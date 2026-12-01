@@ -1,0 +1,58 @@
+/* Decoración original de feria: solo CSS y SVG, sin peticiones externas. */
+.stApp {
+    isolation: isolate;
+    background:
+        radial-gradient(ellipse at 0% 8%, #ffbddf 0%, transparent 37%),
+        radial-gradient(ellipse at 100% 35%, #b7edff 0%, transparent 38%),
+        radial-gradient(ellipse at 10% 85%, #ffe3a8 0%, transparent 40%),
+        linear-gradient(145deg, #f4e8ff, #fff1f6 45%, #e6f7ff);
+}
+[data-testid="stMain"] {position: relative; z-index: 1;}
+[data-testid="stHeader"] {background: rgba(248, 241, 255, .94);}
+.block-container {
+    background: rgba(255, 255, 255, .86);
+    border: 1px solid rgba(255, 255, 255, .95);
+    border-radius: 30px;
+    box-shadow: 0 15px 70px #8c55ad12;
+    margin-top: 1rem;
+}
+.feria-ambiente {
+    position: fixed; inset: 0; z-index: 0; overflow: hidden;
+    pointer-events: none; user-select: none;
+}
+.feria-resplandor {position: absolute; width: 290px; height: 290px; border-radius: 50%; opacity: .55;}
+.feria-resplandor.uno {left: -150px; top: 22%; background: radial-gradient(circle, #f994d2, transparent 70%); animation: paseo-luz 22s ease-in-out infinite;}
+.feria-resplandor.dos {right: -130px; top: 53%; background: radial-gradient(circle, #72d8ed, transparent 70%); animation: paseo-luz 27s ease-in-out -8s infinite reverse;}
+.feria-guirnalda {position: absolute; top: 65px; left: 12px; right: 12px; display: flex; justify-content: space-around; border-top: 2px solid #ad8ac455; border-radius: 50%; height: 30px;}
+.feria-guirnalda i {width: 12px; height: 17px; margin-top: 9px; border-radius: 45% 45% 50% 50%; color: #fb669c; background: currentColor; box-shadow: 0 0 12px 4px currentColor; opacity: .7; animation: brillo-feria 6s ease-in-out infinite;}
+.feria-guirnalda i:nth-child(3n+2) {color: #f2b83f; animation-delay: -2s;}
+.feria-guirnalda i:nth-child(3n) {color: #3bc9d9; animation-delay: -4s;}
+.feria-guirnalda.inferior {top: auto; bottom: 18px; transform: rotate(-3deg); opacity: .55;}
+.feria-rueda {position: absolute; width: 360px; height: 360px; right: -150px; bottom: 7%; opacity: .16; color: #9a61c7; animation: rueda-feria 110s linear infinite;}
+.feria-estrella {position: absolute; color: #d476b3; font-size: 24px; opacity: .55; animation: flotar-feria 12s ease-in-out infinite;}
+.feria-estrella.e1 {left: 3%; top: 35%;}
+.feria-estrella.e2 {right: 3%; top: 19%; color: #ad81d7; animation-delay: -4s;}
+.feria-estrella.e3 {left: 6%; bottom: 12%; color: #dba43f; animation-delay: -8s;}
+.hero {border: 2px solid #d9b5f1; border-bottom: 5px solid #ffc969; box-shadow: 0 8px 28px #9a5ab326;}
+.hero .pill {border-color: #eed0ff; background: #33234d55; color: #fff3d9;}
+.moment {border-color: #decff2; box-shadow: 0 4px 15px #a575bd0a;}
+.recommendation:nth-child(3n+1) {background: #f4edff; border-color: #d8c5f1; color: #523680;}
+.recommendation:nth-child(3n+1) h3 {color: #523680;}
+.recommendation:nth-child(3n+2) {background: #fff0f4; border-color: #f0c8d5; color: #843955;}
+.recommendation:nth-child(3n+2) h3 {color: #843955;}
+.recommendation:nth-child(3n) {background: #e8f8fb; border-color: #b7e4eb; color: #1f6270;}
+.recommendation:nth-child(3n) h3 {color: #1f6270;}
+.tarjeta {border-color: #e4d9ed; box-shadow: 0 5px 20px #7e579312;}
+@keyframes paseo-luz {0%, 100% {transform: translateY(-40px);} 50% {transform: translateY(100px);}}
+@keyframes brillo-feria {0%, 100% {opacity: .5;} 50% {opacity: .95;}}
+@keyframes rueda-feria {to {transform: rotate(360deg);}}
+@keyframes flotar-feria {0%, 100% {transform: translateY(0) rotate(-8deg);} 50% {transform: translateY(-18px) rotate(10deg);}}
+@media (max-width: 600px) {
+    .block-container {border-radius: 20px; margin-top: .4rem; background: rgba(255, 255, 255, .89);}
+    .feria-guirnalda {left: -10px; right: -10px;}
+    .feria-guirnalda i {width: 8px; height: 12px; box-shadow: 0 0 8px 2px currentColor;}
+    .feria-rueda {width: 240px; height: 240px; right: -130px; opacity: .12;}
+}
+@media (prefers-reduced-motion: reduce) {
+    .feria-ambiente *, .hero::after {animation: none !important;}
+}

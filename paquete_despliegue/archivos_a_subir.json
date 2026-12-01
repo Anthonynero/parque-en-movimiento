@@ -1,0 +1,172 @@
+[
+  {
+    "archivo": "app.py",
+    "bytes": 9806,
+    "sha256": "92cac3797e6a024905f9bcfd041805cd64f6be7d6cb5c3f657a867eede74f663"
+  },
+  {
+    "archivo": "assets/atracciones/agua.svg",
+    "bytes": 458,
+    "sha256": "1c6d0086dde18840567b33b3cb2c1b906dde5ad3bb399809612b1b2e8ac77987"
+  },
+  {
+    "archivo": "assets/atracciones/carrusel.svg",
+    "bytes": 462,
+    "sha256": "188e9ffaecd2b76bcaeea65bc176b240bd25c5027139413b67e2ea0e1a4702b7"
+  },
+  {
+    "archivo": "assets/atracciones/montana.svg",
+    "bytes": 486,
+    "sha256": "3530b17a229fdb3d471bc9abcb13c718219c08aaef56c6e88d7534802c5af167"
+  },
+  {
+    "archivo": "assets/atracciones/parque.svg",
+    "bytes": 461,
+    "sha256": "f81d25b841da1a8d0340bbf32a4a5451ab72dc4b9a935e6040fc8793757ed340"
+  },
+  {
+    "archivo": "assets/feria.css",
+    "bytes": 4026,
+    "sha256": "8149bd6f13d18861e54424a8d2b6ddc57650235644e216576da2febc74ad3d4c"
+  },
+  {
+    "archivo": "assets/fotos/carrusel.jpg",
+    "bytes": 116381,
+    "sha256": "9f90b14695902f53eaa321a5e8f081bb943febe048346c39ff9ed5bff4b27a26"
+  },
+  {
+    "archivo": "assets/fotos/juegos/autobus.jpg",
+    "bytes": 126347,
+    "sha256": "d67eba8b32700fea97bd35017cc8a65f7a0d9a193454a928cff75e6e1ce9cb98"
+  },
+  {
+    "archivo": "assets/fotos/juegos/baile.jpg",
+    "bytes": 138220,
+    "sha256": "8ed7b67dbff01204d296ea79072a59920484f78ce9dc21da56f6c852a40d3b7a"
+  },
+  {
+    "archivo": "assets/fotos/juegos/bungee.jpg",
+    "bytes": 63666,
+    "sha256": "423fd895ef26106d4078c3ad2065baef45936374599aa27a6a77ac8433d23913"
+  },
+  {
+    "archivo": "assets/fotos/juegos/chocones.jpg",
+    "bytes": 106896,
+    "sha256": "f27b30d157f1c6209c5004704fa5e7944c93c8956e53c17769bb987171020cbb"
+  },
+  {
+    "archivo": "assets/fotos/juegos/giro.jpg",
+    "bytes": 163734,
+    "sha256": "ecf55f88ca0efbbd55724de3f215c15ef9676c6975f307d524bd3327eae581f7"
+  },
+  {
+    "archivo": "assets/fotos/juegos/karts.jpg",
+    "bytes": 69279,
+    "sha256": "e6130282623d92c4c8346c9bc2fd9db36085545a801eaeedbebd35fa86b3af93"
+  },
+  {
+    "archivo": "assets/fotos/juegos/monorriel.jpg",
+    "bytes": 81870,
+    "sha256": "9f283e533891eed17d8f624dd1b23c838e247c1c72d5ee1e35827f1fd9337e92"
+  },
+  {
+    "archivo": "assets/fotos/juegos/rapidos.jpg",
+    "bytes": 125255,
+    "sha256": "0780500067f5ce8d02f825a6947662f928536ee68504609d6bc3d131fe9680ad"
+  },
+  {
+    "archivo": "assets/fotos/juegos/terror.jpg",
+    "bytes": 143305,
+    "sha256": "5947a73c2dc90e1b7b1da8dd369dc2ecb9bfe1959b2a3b49b0078c215bcb56b8"
+  },
+  {
+    "archivo": "assets/fotos/juegos/tirachinas.jpg",
+    "bytes": 48543,
+    "sha256": "b4fbe737a7d092328e0ab9701dccd72acf90f953611aef1bd74bf191ec1b82ac"
+  },
+  {
+    "archivo": "assets/fotos/juegos/tirolesa.jpg",
+    "bytes": 58082,
+    "sha256": "088618f35a6bb3a80d5cfbf848b0d3a5faf47392555fcc651b74292b12376b5f"
+  },
+  {
+    "archivo": "assets/fotos/juegos/torre.jpg",
+    "bytes": 52869,
+    "sha256": "15b4f1f6f39eb36a3f697364b1ca49a184bd988373312b37d38d46bd774461f6"
+  },
+  {
+    "archivo": "assets/fotos/juegos/tren.jpg",
+    "bytes": 138338,
+    "sha256": "b4a904fe64080b13c959dd5f90042eb171b6d142dad54d01b491c0886e6118c8"
+  },
+  {
+    "archivo": "assets/fotos/juegos/troncos.jpg",
+    "bytes": 154924,
+    "sha256": "9730cb1b79d08cc85b9623e57b361e9962522920279fa2f5953ebede3504cd8e"
+  },
+  {
+    "archivo": "assets/fotos/montana.jpg",
+    "bytes": 279795,
+    "sha256": "c43e352fa4a23619ad89d216fad610534abcd1953ce7517f33010858aca0c43c"
+  },
+  {
+    "archivo": "assets/fotos/rueda.jpg",
+    "bytes": 235915,
+    "sha256": "929bb1391c9596e01d410d819848189505f1f92d649bd62c7756edd869642e6e"
+  },
+  {
+    "archivo": "catalogo_atracciones.json",
+    "bytes": 11782,
+    "sha256": "62c51189e492937d00ef1a9d3c7e1ef28c0f2c2c5225d667b4b1f2b8460ec52e"
+  },
+  {
+    "archivo": "creditos_imagenes.json",
+    "bytes": 10782,
+    "sha256": "26bf99d6cb8caf06631c0f0553e4a68634b6cec84c3ba0380cabe264bb57920d"
+  },
+  {
+    "archivo": "fotos_pendientes.json",
+    "bytes": 930,
+    "sha256": "2d098064bd71b13bf361d64929757043b212b5748902a46806c617a4c0432e19"
+  },
+  {
+    "archivo": "fotos_por_atraccion.json",
+    "bytes": 12262,
+    "sha256": "c5bce2f48c8d43d9cecb17a26d71cb2a0d74a56340f0a05ab7dc9f4a7538d024"
+  },
+  {
+    "archivo": "planificacion_historica/atraccion.json",
+    "bytes": 4751,
+    "sha256": "7e1875e4b52ba6eeae91c0fa13a067f4c7d833fda034e5de980b6ae14582e355"
+  },
+  {
+    "archivo": "planificacion_historica/dia_hora.json",
+    "bytes": 541679,
+    "sha256": "b0faba86ad36462a03671cb2e286a3151c70f307e17fef49031fc4d150db50a6"
+  },
+  {
+    "archivo": "planificacion_historica/mes_dia_hora.json",
+    "bytes": 6085322,
+    "sha256": "a061e1da69c6506a9abad67642df226dbf7df961b447f203fa3180f384643190"
+  },
+  {
+    "archivo": "planificacion_historica/prueba_temporal.json",
+    "bytes": 390,
+    "sha256": "82b3b543e3b27b5295d984c0482436c7a3345695653572db38c047bb2126385c"
+  },
+  {
+    "archivo": "planificacion_historica/validacion.json",
+    "bytes": 1291,
+    "sha256": "26af47257d41b76003f870fb0d9d56cdff3a6871ac0df19d0f828c1e594968ae"
+  },
+  {
+    "archivo": "planificacion_ui.py",
+    "bytes": 9074,
+    "sha256": "d6bcd072a69ad7897ac9209a8524688e0d4785c4f6a81c9eaf2ed613812d3475"
+  },
+  {
+    "archivo": "requirements.txt",
+    "bytes": 84,
+    "sha256": "2f7fbcb2faa0bc5a4fa17738b76e8268c0fbe1f0a72fbbf2d7cab9e71d04bd57"
+  }
+]

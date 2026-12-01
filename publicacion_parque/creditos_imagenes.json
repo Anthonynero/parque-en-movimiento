@@ -1,0 +1,186 @@
+[
+  {
+    "archivo": "assets/fotos/montana.jpg",
+    "titulo": "Mammut Tripsdrill 09.jpg",
+    "autor": "Immanuel Giel",
+    "origen": "https://commons.wikimedia.org/wiki/File:Mammut_Tripsdrill_09.jpg",
+    "licencia": "Dominio público (cesión del autor)",
+    "enlace_licencia": "https://commons.wikimedia.org/wiki/Template:PD-self",
+    "cambios": "Reducción de resolución y compresión JPEG; recorte de presentación mediante CSS.",
+    "sha256": "c43e352fa4a23619ad89d216fad610534abcd1953ce7517f33010858aca0c43c"
+  },
+  {
+    "archivo": "assets/fotos/rueda.jpg",
+    "titulo": "Ferris wheel in Tobu Zoo Park 001.jpg",
+    "autor": "Ocdp",
+    "origen": "https://commons.wikimedia.org/wiki/File:Ferris_wheel_in_Tobu_Zoo_Park_001.jpg",
+    "licencia": "CC0 1.0",
+    "enlace_licencia": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "cambios": "Reducción de resolución y compresión JPEG; recorte de presentación mediante CSS.",
+    "sha256": "929bb1391c9596e01d410d819848189505f1f92d649bd62c7756edd869642e6e"
+  },
+  {
+    "archivo": "assets/fotos/carrusel.jpg",
+    "titulo": "Carrousel de Paris Double decker carousel Quai Branly 2012.jpg",
+    "autor": "Lek03",
+    "origen": "https://commons.wikimedia.org/wiki/File:Carrousel_de_Paris_Double_decker_carousel_Quai_Branly_2012.jpg",
+    "licencia": "CC0 1.0",
+    "enlace_licencia": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "cambios": "Reducción de resolución y compresión JPEG; recorte de presentación mediante CSS.",
+    "sha256": "9f90b14695902f53eaa321a5e8f081bb943febe048346c39ff9ed5bff4b27a26"
+  },
+  {
+    "archivo": "assets/fotos/juegos/karts.jpg",
+    "titulo": "Riding a go kart.jpg",
+    "autor": "Samuel Beals / Acts17:6 (según historial del archivo)",
+    "origen": "https://commons.wikimedia.org/wiki/File:Riding_a_go_kart.jpg",
+    "descarga": "https://upload.wikimedia.org/wikipedia/commons/6/69/Riding_a_go_kart.jpg",
+    "licencia": "Dominio público",
+    "enlace_licencia": "https://commons.wikimedia.org/wiki/Template:PD-self",
+    "cambios": "Reducción y compresión JPEG; recorte visual CSS. Adaptación bajo la misma licencia que la fotografía.",
+    "sha256": "e6130282623d92c4c8346c9bc2fd9db36085545a801eaeedbebd35fa86b3af93"
+  },
+  {
+    "archivo": "assets/fotos/juegos/troncos.jpg",
+    "titulo": "Saw Mill Log Flume 1.jpg",
+    "autor": "Studio Sarah Lou",
+    "origen": "https://commons.wikimedia.org/wiki/File:Saw_Mill_Log_Flume_1.jpg",
+    "descarga": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Saw_Mill_Log_Flume_1.jpg",
+    "licencia": "CC BY 2.0",
+    "enlace_licencia": "https://creativecommons.org/licenses/by/2.0/",
+    "cambios": "Reducción y compresión JPEG; recorte visual CSS. Adaptación bajo la misma licencia que la fotografía.",
+    "sha256": "9730cb1b79d08cc85b9623e57b361e9962522920279fa2f5953ebede3504cd8e"
+  },
+  {
+    "archivo": "assets/fotos/juegos/rapidos.jpg",
+    "titulo": "Thunder River Rapids Ride.jpg",
+    "autor": "91RS",
+    "origen": "https://commons.wikimedia.org/wiki/File:Thunder_River_Rapids_Ride.jpg",
+    "descarga": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Thunder_River_Rapids_Ride.jpg",
+    "licencia": "CC BY 2.0",
+    "enlace_licencia": "https://creativecommons.org/licenses/by/2.0/",
+    "cambios": "Reducción y compresión JPEG; recorte visual CSS. Adaptación bajo la misma licencia que la fotografía.",
+    "sha256": "0780500067f5ce8d02f825a6947662f928536ee68504609d6bc3d131fe9680ad"
+  },
+  {
+    "archivo": "assets/fotos/juegos/tirolesa.jpg",
+    "titulo": "Zipline 1.jpg",
+    "autor": "Wallpaperhd.io",
+    "origen": "https://commons.wikimedia.org/wiki/File:Zipline_1.jpg",
+    "descarga": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Zipline_1.jpg",
+    "licencia": "CC0 1.0",
+    "enlace_licencia": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "cambios": "Reducción y compresión JPEG; recorte visual CSS. Adaptación bajo la misma licencia que la fotografía.",
+    "sha256": "088618f35a6bb3a80d5cfbf848b0d3a5faf47392555fcc651b74292b12376b5f"
+  },
+  {
+    "archivo": "assets/fotos/juegos/tren.jpg",
+    "titulo": "OsakaCastle-Train.jpg",
+    "autor": "Inoue-hiro",
+    "origen": "https://commons.wikimedia.org/wiki/File:OsakaCastle-Train.jpg",
+    "descarga": "https://upload.wikimedia.org/wikipedia/commons/a/aa/OsakaCastle-Train.jpg",
+    "licencia": "CC BY-SA 3.0",
+    "enlace_licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "cambios": "Reducción y compresión JPEG; recorte visual CSS. Adaptación bajo la misma licencia que la fotografía.",
+    "sha256": "b4a904fe64080b13c959dd5f90042eb171b6d142dad54d01b491c0886e6118c8"
+  },
+  {
+    "archivo": "assets/fotos/juegos/terror.jpg",
+    "titulo": "Haunted House Dark Ride - panoramio - Corey Coyle.jpg",
+    "autor": "Corey Coyle",
+    "origen": "https://commons.wikimedia.org/wiki/File:Haunted_House_Dark_Ride_-_panoramio_-_Corey_Coyle.jpg",
+    "descarga": "https://upload.wikimedia.org/wikipedia/commons/4/42/Haunted_House_Dark_Ride_-_panoramio_-_Corey_Coyle.jpg",
+    "licencia": "CC BY 3.0",
+    "enlace_licencia": "https://creativecommons.org/licenses/by/3.0/",
+    "cambios": "Reducción y compresión JPEG; recorte visual CSS. Adaptación bajo la misma licencia que la fotografía.",
+    "sha256": "5947a73c2dc90e1b7b1da8dd369dc2ecb9bfe1959b2a3b49b0078c215bcb56b8"
+  },
+  {
+    "archivo": "assets/fotos/juegos/chocones.jpg",
+    "titulo": "BumperCar.jpg",
+    "autor": "RanchoRosco",
+    "origen": "https://commons.wikimedia.org/wiki/File:BumperCar.jpg",
+    "descarga": "https://upload.wikimedia.org/wikipedia/commons/8/88/BumperCar.jpg",
+    "licencia": "CC BY-SA 3.0",
+    "enlace_licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "cambios": "Reducción y compresión JPEG; recorte visual CSS. Adaptación bajo la misma licencia que la fotografía.",
+    "sha256": "f27b30d157f1c6209c5004704fa5e7944c93c8956e53c17769bb987171020cbb"
+  },
+  {
+    "archivo": "assets/fotos/juegos/autobus.jpg",
+    "titulo": "Mt. Olympus Theme Park - Zamperla Crazy Bus.jpg",
+    "autor": "Jeremy Thompson",
+    "origen": "https://commons.wikimedia.org/wiki/File:Mt._Olympus_Theme_Park_-_Zamperla_Crazy_Bus.jpg",
+    "descarga": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Mt._Olympus_Theme_Park_-_Zamperla_Crazy_Bus.jpg",
+    "licencia": "CC BY 2.0",
+    "enlace_licencia": "https://creativecommons.org/licenses/by/2.0/",
+    "cambios": "Reducción y compresión JPEG; recorte visual CSS. Adaptación bajo la misma licencia que la fotografía.",
+    "sha256": "d67eba8b32700fea97bd35017cc8a65f7a0d9a193454a928cff75e6e1ce9cb98"
+  },
+  {
+    "archivo": "assets/fotos/juegos/monorriel.jpg",
+    "titulo": "Expo 64 Monorail.jpg",
+    "autor": "Paebi",
+    "origen": "https://commons.wikimedia.org/wiki/File:Expo_64_Monorail.jpg",
+    "descarga": "https://upload.wikimedia.org/wikipedia/commons/8/88/Expo_64_Monorail.jpg",
+    "licencia": "CC BY-SA 4.0",
+    "enlace_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "cambios": "Reducción y compresión JPEG; recorte visual CSS. Adaptación bajo la misma licencia que la fotografía.",
+    "sha256": "9f283e533891eed17d8f624dd1b23c838e247c1c72d5ee1e35827f1fd9337e92"
+  },
+  {
+    "archivo": "assets/fotos/juegos/baile.jpg",
+    "titulo": "Crazy Dance - panoramio.jpg",
+    "autor": "Corey Coyle",
+    "origen": "https://commons.wikimedia.org/wiki/File:Crazy_Dance_-_panoramio.jpg",
+    "descarga": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Crazy_Dance_-_panoramio.jpg",
+    "licencia": "CC BY 3.0",
+    "enlace_licencia": "https://creativecommons.org/licenses/by/3.0/",
+    "cambios": "Reducción y compresión JPEG; recorte visual CSS. Adaptación bajo la misma licencia que la fotografía.",
+    "sha256": "8ed7b67dbff01204d296ea79072a59920484f78ce9dc21da56f6c852a40d3b7a"
+  },
+  {
+    "archivo": "assets/fotos/juegos/torre.jpg",
+    "titulo": "PCW Drop Tower 2005.jpg",
+    "autor": "GTD Aquitaine",
+    "origen": "https://commons.wikimedia.org/wiki/File:PCW_Drop_Tower_2005.jpg",
+    "descarga": "https://upload.wikimedia.org/wikipedia/commons/4/4d/PCW_Drop_Tower_2005.jpg",
+    "licencia": "Dominio público (cesión del autor)",
+    "enlace_licencia": "https://commons.wikimedia.org/wiki/Template:PD-self",
+    "cambios": "Reducción y compresión JPEG; recorte visual CSS. Adaptación bajo la misma licencia que la fotografía.",
+    "sha256": "15b4f1f6f39eb36a3f697364b1ca49a184bd988373312b37d38d46bd774461f6"
+  },
+  {
+    "archivo": "assets/fotos/juegos/bungee.jpg",
+    "titulo": "Bungee jumping @ Scheveningen Pier @ Scheveningen @ The Hague (20582832061).jpg",
+    "autor": "Guilhem Vellut",
+    "origen": "https://commons.wikimedia.org/wiki/File:Bungee_jumping_%40_Scheveningen_Pier_%40_Scheveningen_%40_The_Hague_%2820582832061%29.jpg",
+    "descarga": "https://upload.wikimedia.org/wikipedia/commons/5/53/Bungee_jumping_%40_Scheveningen_Pier_%40_Scheveningen_%40_The_Hague_%2820582832061%29.jpg",
+    "licencia": "CC BY 2.0",
+    "enlace_licencia": "https://creativecommons.org/licenses/by/2.0/",
+    "cambios": "Reducción y compresión JPEG; recorte visual CSS. Adaptación bajo la misma licencia que la fotografía.",
+    "sha256": "423fd895ef26106d4078c3ad2065baef45936374599aa27a6a77ac8433d23913"
+  },
+  {
+    "archivo": "assets/fotos/juegos/tirachinas.jpg",
+    "titulo": "Slingshot Ride (2777629387).jpg",
+    "autor": "daryl_mitchell",
+    "origen": "https://commons.wikimedia.org/wiki/File:Slingshot_Ride_%282777629387%29.jpg",
+    "descarga": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Slingshot_Ride_%282777629387%29.jpg",
+    "licencia": "CC BY-SA 2.0",
+    "enlace_licencia": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "cambios": "Reducción y compresión JPEG; recorte visual CSS. Adaptación bajo la misma licencia que la fotografía.",
+    "sha256": "b4fbe737a7d092328e0ab9701dccd72acf90f953611aef1bd74bf191ec1b82ac"
+  },
+  {
+    "archivo": "assets/fotos/juegos/giro.jpg",
+    "titulo": "Top Spin Huss di gardaland.JPG",
+    "autor": "Basilico",
+    "origen": "https://commons.wikimedia.org/wiki/File:Top_Spin_Huss_di_gardaland.JPG",
+    "descarga": "https://upload.wikimedia.org/wikipedia/commons/8/88/Top_Spin_Huss_di_gardaland.JPG",
+    "licencia": "CC BY-SA 3.0",
+    "enlace_licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "cambios": "Reducción y compresión JPEG; recorte visual CSS. Adaptación bajo la misma licencia que la fotografía.",
+    "sha256": "ecf55f88ca0efbbd55724de3f215c15ef9676c6975f307d524bd3327eae581f7"
+  }
+]

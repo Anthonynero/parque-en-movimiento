@@ -1,0 +1,306 @@
+{
+  "Aeroplane Ride": {
+    "categoria": "Sin información",
+    "descripcion": "Sin información",
+    "modalidad": "Sin información",
+    "ilustracion": "parque",
+    "foto_archivo": "assets/fotos/rueda.jpg",
+    "foto_nota": "Foto de ambiente de parque; identidad del juego sin confirmar"
+  },
+  "Bumper Cars": {
+    "categoria": "Sin información",
+    "descripcion": "Sin información",
+    "modalidad": "Sin información",
+    "ilustracion": "parque",
+    "foto_archivo": "assets/fotos/juegos/chocones.jpg",
+    "foto_nota": "Foto real referencial de la categoría; no es el juego del dataset"
+  },
+  "Bungee Jump": {
+    "categoria": "Sin información",
+    "descripcion": "Sin información",
+    "modalidad": "Sin información",
+    "ilustracion": "parque",
+    "foto_archivo": "assets/fotos/juegos/bungee.jpg",
+    "foto_nota": "Foto real referencial de la categoría; no es el juego del dataset"
+  },
+  "Circus Train": {
+    "categoria": "Sin información",
+    "descripcion": "Sin información",
+    "modalidad": "Sin información",
+    "ilustracion": "parque",
+    "foto_archivo": "assets/fotos/juegos/tren.jpg",
+    "foto_nota": "Foto real referencial de la categoría; no es el juego del dataset"
+  },
+  "Crazy Bus": {
+    "categoria": "Sin información",
+    "descripcion": "Sin información",
+    "modalidad": "Sin información",
+    "ilustracion": "parque",
+    "foto_archivo": "assets/fotos/juegos/autobus.jpg",
+    "foto_nota": "Foto real referencial de la categoría; no es el juego del dataset"
+  },
+  "Crazy Dance": {
+    "categoria": "Sin información",
+    "descripcion": "Sin información",
+    "modalidad": "Sin información",
+    "ilustracion": "parque",
+    "foto_archivo": "assets/fotos/juegos/baile.jpg",
+    "foto_nota": "Foto real referencial de la categoría; no es el juego del dataset"
+  },
+  "Dizzy Dropper": {
+    "categoria": "Sin información",
+    "descripcion": "Sin información",
+    "modalidad": "Sin información",
+    "ilustracion": "parque",
+    "foto_archivo": "assets/fotos/rueda.jpg",
+    "foto_nota": "Foto de ambiente de parque; identidad del juego sin confirmar"
+  },
+  "Drop Tower": {
+    "categoria": "Sin información",
+    "descripcion": "Sin información",
+    "modalidad": "Sin información",
+    "ilustracion": "parque",
+    "foto_archivo": "assets/fotos/juegos/torre.jpg",
+    "foto_nota": "Foto real referencial de la categoría; no es el juego del dataset"
+  },
+  "Flying Coaster": {
+    "categoria": "Montaña rusa (referencial)",
+    "descripcion": "Sin información",
+    "modalidad": "Sin información",
+    "ilustracion": "montana",
+    "foto": "montana",
+    "foto_archivo": "assets/fotos/montana.jpg",
+    "foto_nota": "Foto referencial de montaña rusa; no representa este modelo específico"
+  },
+  "Free Fall": {
+    "categoria": "Sin información",
+    "descripcion": "Sin información",
+    "modalidad": "Sin información",
+    "ilustracion": "parque",
+    "foto_archivo": "assets/fotos/juegos/torre.jpg",
+    "foto_nota": "Foto real referencial de la categoría; no es el juego del dataset"
+  },
+  "Giant Wheel": {
+    "categoria": "Rueda de la fortuna (referencial)",
+    "descripcion": "Sin información",
+    "modalidad": "Sin información",
+    "ilustracion": "parque",
+    "foto": "rueda",
+    "foto_archivo": "assets/fotos/rueda.jpg",
+    "foto_nota": "Foto referencial de rueda de la fortuna; no es el juego del dataset"
+  },
+  "Giga Coaster": {
+    "categoria": "Montaña rusa (referencial)",
+    "descripcion": "Sin información",
+    "modalidad": "Sin información",
+    "ilustracion": "montana",
+    "foto": "montana",
+    "foto_archivo": "assets/fotos/montana.jpg",
+    "foto_nota": "Foto referencial de montaña rusa; no representa este modelo específico"
+  },
+  "Go-Karts": {
+    "categoria": "Sin información",
+    "descripcion": "Sin información",
+    "modalidad": "Sin información",
+    "ilustracion": "parque",
+    "foto_archivo": "assets/fotos/juegos/karts.jpg",
+    "foto_nota": "Foto real referencial de la categoría; no es el juego del dataset"
+  },
+  "Gondola": {
+    "categoria": "Sin información",
+    "descripcion": "Sin información",
+    "modalidad": "Sin información",
+    "ilustracion": "parque",
+    "foto_archivo": "assets/fotos/rueda.jpg",
+    "foto_nota": "Foto de ambiente de parque; identidad del juego sin confirmar"
+  },
+  "Haunted House": {
+    "categoria": "Sin información",
+    "descripcion": "Sin información",
+    "modalidad": "Sin información",
+    "ilustracion": "parque",
+    "foto_archivo": "assets/fotos/juegos/terror.jpg",
+    "foto_nota": "Foto real referencial de la categoría; no es el juego del dataset"
+  },
+  "Himalaya Ride": {
+    "categoria": "Sin información",
+    "descripcion": "Sin información",
+    "modalidad": "Sin información",
+    "ilustracion": "parque",
+    "foto_archivo": "assets/fotos/rueda.jpg",
+    "foto_nota": "Foto de ambiente de parque; identidad del juego sin confirmar"
+  },
+  "Inverted Coaster": {
+    "categoria": "Montaña rusa (referencial)",
+    "descripcion": "Sin información",
+    "modalidad": "Sin información",
+    "ilustracion": "montana",
+    "foto": "montana",
+    "foto_archivo": "assets/fotos/montana.jpg",
+    "foto_nota": "Foto referencial de montaña rusa; no representa este modelo específico"
+  },
+  "Kiddie Coaster": {
+    "categoria": "Montaña rusa (referencial)",
+    "descripcion": "Sin información",
+    "modalidad": "Sin información",
+    "ilustracion": "montana",
+    "foto": "montana",
+    "foto_archivo": "assets/fotos/montana.jpg",
+    "foto_nota": "Foto referencial de montaña rusa; no representa este modelo específico"
+  },
+  "Log Flume": {
+    "categoria": "Juego acuático (referencial)",
+    "descripcion": "Sin información",
+    "modalidad": "Sin información",
+    "ilustracion": "agua",
+    "foto_archivo": "assets/fotos/juegos/troncos.jpg",
+    "foto_nota": "Foto real referencial de la categoría; no es el juego del dataset"
+  },
+  "Merry Go Round": {
+    "categoria": "Carrusel (referencial)",
+    "descripcion": "Sin información",
+    "modalidad": "Sin información",
+    "ilustracion": "carrusel",
+    "foto": "carrusel",
+    "foto_archivo": "assets/fotos/carrusel.jpg",
+    "foto_nota": "Foto referencial de carrusel; no es el juego del dataset"
+  },
+  "Monorail": {
+    "categoria": "Sin información",
+    "descripcion": "Sin información",
+    "modalidad": "Sin información",
+    "ilustracion": "parque",
+    "foto_archivo": "assets/fotos/juegos/monorriel.jpg",
+    "foto_nota": "Foto real referencial de la categoría; no es el juego del dataset"
+  },
+  "Oz Theatre": {
+    "categoria": "Sin información",
+    "descripcion": "Sin información",
+    "modalidad": "Sin información",
+    "ilustracion": "parque",
+    "foto_archivo": "assets/fotos/rueda.jpg",
+    "foto_nota": "Foto de ambiente de parque; identidad del juego sin confirmar"
+  },
+  "Pirate Ship": {
+    "categoria": "Sin información",
+    "descripcion": "Sin información",
+    "modalidad": "Sin información",
+    "ilustracion": "parque",
+    "foto_archivo": "assets/fotos/rueda.jpg",
+    "foto_nota": "Foto de ambiente de parque; identidad del juego sin confirmar"
+  },
+  "Power Tower": {
+    "categoria": "Sin información",
+    "descripcion": "Sin información",
+    "modalidad": "Sin información",
+    "ilustracion": "parque",
+    "foto_archivo": "assets/fotos/rueda.jpg",
+    "foto_nota": "Foto de ambiente de parque; identidad del juego sin confirmar"
+  },
+  "Rapids Ride": {
+    "categoria": "Juego acuático (referencial)",
+    "descripcion": "Sin información",
+    "modalidad": "Sin información",
+    "ilustracion": "agua",
+    "foto_archivo": "assets/fotos/juegos/rapidos.jpg",
+    "foto_nota": "Foto real referencial de la categoría; no es el juego del dataset"
+  },
+  "Reverse Bungee": {
+    "categoria": "Sin información",
+    "descripcion": "Sin información",
+    "modalidad": "Sin información",
+    "ilustracion": "parque",
+    "foto_archivo": "assets/fotos/juegos/tirachinas.jpg",
+    "foto_nota": "Foto real referencial de la categoría; no es el juego del dataset"
+  },
+  "Roller Coaster": {
+    "categoria": "Montaña rusa (referencial)",
+    "descripcion": "Sin información",
+    "modalidad": "Sin información",
+    "ilustracion": "montana",
+    "foto": "montana",
+    "foto_archivo": "assets/fotos/montana.jpg",
+    "foto_nota": "Foto referencial de montaña rusa; no representa este modelo específico"
+  },
+  "Scooby Doo": {
+    "categoria": "Sin información",
+    "descripcion": "Sin información",
+    "modalidad": "Sin información",
+    "ilustracion": "parque",
+    "foto_archivo": "assets/fotos/rueda.jpg",
+    "foto_nota": "Foto de ambiente de parque; identidad del juego sin confirmar"
+  },
+  "Skyway": {
+    "categoria": "Sin información",
+    "descripcion": "Sin información",
+    "modalidad": "Sin información",
+    "ilustracion": "parque",
+    "foto_archivo": "assets/fotos/rueda.jpg",
+    "foto_nota": "Foto de ambiente de parque; identidad del juego sin confirmar"
+  },
+  "Sling Shot": {
+    "categoria": "Sin información",
+    "descripcion": "Sin información",
+    "modalidad": "Sin información",
+    "ilustracion": "parque",
+    "foto_archivo": "assets/fotos/juegos/tirachinas.jpg",
+    "foto_nota": "Foto real referencial de la categoría; no es el juego del dataset"
+  },
+  "Spinning Coaster": {
+    "categoria": "Montaña rusa (referencial)",
+    "descripcion": "Sin información",
+    "modalidad": "Sin información",
+    "ilustracion": "montana",
+    "foto": "montana",
+    "foto_archivo": "assets/fotos/montana.jpg",
+    "foto_nota": "Foto referencial de montaña rusa; no representa este modelo específico"
+  },
+  "Spiral Slide": {
+    "categoria": "Sin información",
+    "descripcion": "Sin información",
+    "modalidad": "Sin información",
+    "ilustracion": "parque",
+    "foto_archivo": "assets/fotos/rueda.jpg",
+    "foto_nota": "Foto de ambiente de parque; identidad del juego sin confirmar"
+  },
+  "Superman Ride": {
+    "categoria": "Sin información",
+    "descripcion": "Sin información",
+    "modalidad": "Sin información",
+    "ilustracion": "parque",
+    "foto_archivo": "assets/fotos/rueda.jpg",
+    "foto_nota": "Foto de ambiente de parque; identidad del juego sin confirmar"
+  },
+  "Swing Ride": {
+    "categoria": "Sin información",
+    "descripcion": "Sin información",
+    "modalidad": "Sin información",
+    "ilustracion": "parque",
+    "foto_archivo": "assets/fotos/rueda.jpg",
+    "foto_nota": "Foto de ambiente de parque; identidad del juego sin confirmar"
+  },
+  "Top Spin": {
+    "categoria": "Sin información",
+    "descripcion": "Sin información",
+    "modalidad": "Sin información",
+    "ilustracion": "parque",
+    "foto_archivo": "assets/fotos/juegos/giro.jpg",
+    "foto_nota": "Foto real referencial de la categoría; no es el juego del dataset"
+  },
+  "Water Ride": {
+    "categoria": "Juego acuático (referencial)",
+    "descripcion": "Sin información",
+    "modalidad": "Sin información",
+    "ilustracion": "agua",
+    "foto_archivo": "assets/fotos/juegos/troncos.jpg",
+    "foto_nota": "Foto real referencial de la categoría; no es el juego del dataset"
+  },
+  "Zipline": {
+    "categoria": "Sin información",
+    "descripcion": "Sin información",
+    "modalidad": "Sin información",
+    "ilustracion": "parque",
+    "foto_archivo": "assets/fotos/juegos/tirolesa.jpg",
+    "foto_nota": "Foto real referencial de la categoría; no es el juego del dataset"
+  }
+}

@@ -1,0 +1,261 @@
+[
+  {
+    "ATRACCION":"Aeroplane Ride",
+    "media":36.2060806982,
+    "n":35292,
+    "dias":875,
+    "dispersion":18.1755769102
+  },
+  {
+    "ATRACCION":"Bumper Cars",
+    "media":11.0250022511,
+    "n":33317,
+    "dias":747,
+    "dispersion":8.4396933578
+  },
+  {
+    "ATRACCION":"Bungee Jump",
+    "media":21.2425697989,
+    "n":33310,
+    "dias":757,
+    "dispersion":17.8855143053
+  },
+  {
+    "ATRACCION":"Circus Train",
+    "media":5.1925464003,
+    "n":33836,
+    "dias":854,
+    "dispersion":2.04190299
+  },
+  {
+    "ATRACCION":"Crazy Bus",
+    "media":29.5657336726,
+    "n":35370,
+    "dias":888,
+    "dispersion":19.9268713583
+  },
+  {
+    "ATRACCION":"Crazy Dance",
+    "media":5.0892901372,
+    "n":40374,
+    "dias":875,
+    "dispersion":1.3073408109
+  },
+  {
+    "ATRACCION":"Dizzy Dropper",
+    "media":9.9609230117,
+    "n":37746,
+    "dias":841,
+    "dispersion":5.9159507223
+  },
+  {
+    "ATRACCION":"Drop Tower",
+    "media":23.8065175007,
+    "n":32313,
+    "dias":736,
+    "dispersion":14.6011365913
+  },
+  {
+    "ATRACCION":"Flying Coaster",
+    "media":20.6652342667,
+    "n":36070,
+    "dias":850,
+    "dispersion":15.6413197376
+  },
+  {
+    "ATRACCION":"Free Fall",
+    "media":44.453259353,
+    "n":30819,
+    "dias":883,
+    "dispersion":20.9531285946
+  },
+  {
+    "ATRACCION":"Giant Wheel",
+    "media":44.4516361585,
+    "n":31904,
+    "dias":871,
+    "dispersion":21.5352303584
+  },
+  {
+    "ATRACCION":"Giga Coaster",
+    "media":13.0545018703,
+    "n":37962,
+    "dias":869,
+    "dispersion":12.2915594173
+  },
+  {
+    "ATRACCION":"Go-Karts",
+    "media":33.2360939431,
+    "n":36405,
+    "dias":847,
+    "dispersion":19.6969860803
+  },
+  {
+    "ATRACCION":"Gondola",
+    "media":17.3645864955,
+    "n":23059,
+    "dias":618,
+    "dispersion":11.2017431417
+  },
+  {
+    "ATRACCION":"Haunted House",
+    "media":14.6658094132,
+    "n":36162,
+    "dias":877,
+    "dispersion":9.3431228151
+  },
+  {
+    "ATRACCION":"Himalaya Ride",
+    "media":4.9007986905,
+    "n":35433,
+    "dias":773,
+    "dispersion":1.0304999285
+  },
+  {
+    "ATRACCION":"Inverted Coaster",
+    "media":38.474137931,
+    "n":9860,
+    "dias":384,
+    "dispersion":18.9872352773
+  },
+  {
+    "ATRACCION":"Kiddie Coaster",
+    "media":7.201116421,
+    "n":24901,
+    "dias":758,
+    "dispersion":4.9956077454
+  },
+  {
+    "ATRACCION":"Log Flume",
+    "media":38.4176321448,
+    "n":31159,
+    "dias":709,
+    "dispersion":18.7858020754
+  },
+  {
+    "ATRACCION":"Merry Go Round",
+    "media":17.262002294,
+    "n":18309,
+    "dias":409,
+    "dispersion":14.6373841143
+  },
+  {
+    "ATRACCION":"Monorail",
+    "media":54.1073196605,
+    "n":28280,
+    "dias":785,
+    "dispersion":20.2108298605
+  },
+  {
+    "ATRACCION":"Oz Theatre",
+    "media":7.600468409,
+    "n":18787,
+    "dias":681,
+    "dispersion":4.1777237461
+  },
+  {
+    "ATRACCION":"Pirate Ship",
+    "media":31.0379458764,
+    "n":20213,
+    "dias":449,
+    "dispersion":14.264617557
+  },
+  {
+    "ATRACCION":"Power Tower",
+    "media":10.2418748554,
+    "n":34584,
+    "dias":861,
+    "dispersion":6.8553397681
+  },
+  {
+    "ATRACCION":"Rapids Ride",
+    "media":16.7836076318,
+    "n":27464,
+    "dias":767,
+    "dispersion":12.7119613775
+  },
+  {
+    "ATRACCION":"Reverse Bungee",
+    "media":35.6246132904,
+    "n":32324,
+    "dias":861,
+    "dispersion":15.2173245508
+  },
+  {
+    "ATRACCION":"Roller Coaster",
+    "media":21.1816374421,
+    "n":30682,
+    "dias":888,
+    "dispersion":10.6483457335
+  },
+  {
+    "ATRACCION":"Scooby Doo",
+    "media":38.1229578941,
+    "n":32442,
+    "dias":887,
+    "dispersion":21.7158897749
+  },
+  {
+    "ATRACCION":"Skyway",
+    "media":13.3610796362,
+    "n":34419,
+    "dias":877,
+    "dispersion":9.2834830936
+  },
+  {
+    "ATRACCION":"Sling Shot",
+    "media":12.9199660633,
+    "n":24752,
+    "dias":611,
+    "dispersion":8.2747418561
+  },
+  {
+    "ATRACCION":"Spinning Coaster",
+    "media":28.3964417669,
+    "n":42493,
+    "dias":888,
+    "dispersion":17.7611321874
+  },
+  {
+    "ATRACCION":"Spiral Slide",
+    "media":52.7197405005,
+    "n":26975,
+    "dias":878,
+    "dispersion":25.1792279687
+  },
+  {
+    "ATRACCION":"Superman Ride",
+    "media":22.0469148006,
+    "n":26303,
+    "dias":754,
+    "dispersion":6.9865337169
+  },
+  {
+    "ATRACCION":"Swing Ride",
+    "media":44.9561027225,
+    "n":34968,
+    "dias":850,
+    "dispersion":19.2310107202
+  },
+  {
+    "ATRACCION":"Top Spin",
+    "media":7.8460814511,
+    "n":11688,
+    "dias":386,
+    "dispersion":4.1794898709
+  },
+  {
+    "ATRACCION":"Water Ride",
+    "media":20.8065857786,
+    "n":34863,
+    "dias":852,
+    "dispersion":10.8173364107
+  },
+  {
+    "ATRACCION":"Zipline",
+    "media":25.2136347497,
+    "n":42245,
+    "dias":880,
+    "dispersion":14.2615196183
+  }
+]

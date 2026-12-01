@@ -1,0 +1,10 @@
+{
+  "periodo_inicio": "2021-12-16",
+  "periodo_fin": "2022-08-18",
+  "filas_operacion": 331950,
+  "filas_comparables": 265609,
+  "cobertura": 0.8001476125922579,
+  "MAE_referencia_en_cubiertos": 9.952498657665606,
+  "MAE_base_en_mismos_registros": 11.443542612927141,
+  "limitacion": "Evaluación temporal en el dataset del proyecto, no validación de un parque real ni de 2026."
+}

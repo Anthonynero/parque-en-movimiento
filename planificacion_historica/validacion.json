@@ -1,0 +1,38 @@
+{
+  "tipo": "referencia estadística histórica; no es el modelo publicado",
+  "seleccion": "mes_dia_hora",
+  "resultados_validacion": [
+    {
+      "referencia": "atraccion",
+      "MAE": 11.389351331032616,
+      "RMSE": 15.61976426003262,
+      "cobertura_especifica": 1.0,
+      "filas_validacion": 242995
+    },
+    {
+      "referencia": "dia_hora",
+      "MAE": 10.442266495065082,
+      "RMSE": 14.753771345828255,
+      "cobertura_especifica": 0.9926418239058417,
+      "filas_validacion": 242995
+    },
+    {
+      "referencia": "mes_dia_hora",
+      "MAE": 10.356287045991097,
+      "RMSE": 14.78013257025471,
+      "cobertura_especifica": 0.8789892796148069,
+      "filas_validacion": 242995
+    }
+  ],
+  "filas_train": 1137083,
+  "filas_validacion": 242995,
+  "inicio_train": "2018-01-01",
+  "fin_train": "2020-10-30",
+  "inicio_validacion": "2021-06-15",
+  "fin_validacion": "2021-12-14",
+  "minimo_dias": 6,
+  "condicion": "Períodos con OPEN_TIME>0, CAPACITY>0 e IS_BROKEN falso.",
+  "procedencia_parque": "Sin confirmar por el propietario del proyecto",
+  "validacion_externa": false,
+  "advertencia": "Selección sobre validación; prueba final y validación de parque pendientes. No certifica esperas futuras ni ausencia de personas."
+}
